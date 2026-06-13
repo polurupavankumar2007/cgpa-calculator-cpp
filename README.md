@@ -1,2 +1,11 @@
-# cgpa-calculator-cpp
-A simple C++ application that calculates CGPA using grade points and credit hours.
+# CGPA Calculator in C++
+
+A simple C++ program that calculates CGPA based on grade points and credits.
+
+## Formula
+CGPA = Σ(Grade Point × Credits) / Σ(Credits)
+
+## How to Run
+
+g++ cgpa_calculator.cpp -o cgpa
+./cgpa
