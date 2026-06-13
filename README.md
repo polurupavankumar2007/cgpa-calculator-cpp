@@ -1,21 +1,21 @@
-# 🎓 CGPA Calculator in C++
+#  CGPA Calculator in C++
 
 A simple C++ program that calculates the **Cumulative Grade Point Average (CGPA)** of a student based on the grade points entered for each subject.
 
-## 🚀 Features
+##  Features
 
 - Calculate CGPA for multiple subjects
 - Simple console-based interface
 - Fast and easy to use
 - Beginner-friendly C++ project
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - C++
 - Standard Template Library (STL)
 - GCC/MinGW Compiler
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 cgpa-calculator-cpp/
@@ -51,7 +51,7 @@ g++ cgpa_calculator.cpp -o cgpa_calculator
 ./cgpa_calculator
 ```
 
-## 💻 Sample Output
+##  Sample Output
 
 ```text
 Enter the number of subjects: 5
@@ -65,7 +65,7 @@ Enter grade point for Subject 5: 9
 CGPA = 8.60
 ```
 
-## 🧮 Formula Used
+##  Formula Used
 
 CGPA is calculated using:
 
@@ -73,7 +73,7 @@ CGPA is calculated using:
 CGPA = \frac{\sum Grade\ Points}{Number\ of\ Subjects}
 \]
 
-## 🔮 Future Enhancements
+##  Future Enhancements
 
 - Credit-based CGPA calculation
 - GPA to Percentage conversion
@@ -81,7 +81,7 @@ CGPA = \frac{\sum Grade\ Points}{Number\ of\ Subjects}
 - File handling for storing records
 - Graphical User Interface (GUI)
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome!
 
@@ -91,11 +91,9 @@ Contributions are welcome!
 4. Push to your branch
 5. Open a Pull Request
 
-## 📄 License
 
-This project is licensed under the MIT License.
 
-## 👨‍💻 Author
+##  Author
 
 Poluru PavanKumar
 
