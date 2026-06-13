@@ -1,40 +1,102 @@
-#include <iostream>
-#include <iomanip>
+# 🎓 CGPA Calculator in C++
 
-using namespace std;
+A simple C++ program that calculates the **Cumulative Grade Point Average (CGPA)** of a student based on the grade points entered for each subject.
 
-int main() {
-    int n;
-    double gradePoint, credit;
-    double totalWeightedPoints = 0;
-    double totalCredits = 0;
+## 🚀 Features
 
-    cout << "===== CGPA Calculator =====" << endl;
-    cout << "Enter number of subjects: ";
-    cin >> n;
+- Calculate CGPA for multiple subjects
+- Simple console-based interface
+- Fast and easy to use
+- Beginner-friendly C++ project
 
-    for (int i = 1; i <= n; i++) {
-        cout << "\nSubject " << i << endl;
+## 🛠️ Technologies Used
 
-        cout << "Enter Grade Point (0-10): ";
-        cin >> gradePoint;
+- C++
+- Standard Template Library (STL)
+- GCC/MinGW Compiler
 
-        cout << "Enter Credit Hours: ";
-        cin >> credit;
+## 📁 Project Structure
 
-        totalWeightedPoints += gradePoint * credit;
-        totalCredits += credit;
-    }
+```text
+cgpa-calculator-cpp/
+│
+├── cgpa_calculator.cpp
+├── README.md
+└── LICENSE
+```
 
-    if (totalCredits == 0) {
-        cout << "Error: Total credits cannot be zero." << endl;
-        return 1;
-    }
+## 📖 How to Run
 
-    double cgpa = totalWeightedPoints / totalCredits;
+### Clone the Repository
 
-    cout << fixed << setprecision(2);
-    cout << "\nYour CGPA is: " << cgpa << endl;
+```bash
+git clone https://github.com/your-username/cgpa-calculator-cpp.git
+```
 
-    return 0;
-}
+### Navigate to the Project Directory
+
+```bash
+cd cgpa-calculator-cpp
+```
+
+### Compile the Program
+
+```bash
+g++ cgpa_calculator.cpp -o cgpa_calculator
+```
+
+### Run the Program
+
+```bash
+./cgpa_calculator
+```
+
+## 💻 Sample Output
+
+```text
+Enter the number of subjects: 5
+
+Enter grade point for Subject 1: 9
+Enter grade point for Subject 2: 8
+Enter grade point for Subject 3: 10
+Enter grade point for Subject 4: 7
+Enter grade point for Subject 5: 9
+
+CGPA = 8.60
+```
+
+## 🧮 Formula Used
+
+CGPA is calculated using:
+
+\[
+CGPA = \frac{\sum Grade\ Points}{Number\ of\ Subjects}
+\]
+
+## 🔮 Future Enhancements
+
+- Credit-based CGPA calculation
+- GPA to Percentage conversion
+- Semester-wise CGPA tracking
+- File handling for storing records
+- Graphical User Interface (GUI)
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push to your branch
+5. Open a Pull Request
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+## 👨‍💻 Author
+
+Poluru PavanKumar
+
+GitHub: https://github.com/your-Poluru PavanKumar
